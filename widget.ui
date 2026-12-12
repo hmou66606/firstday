@@ -16,29 +16,74 @@
   <widget class="QWidget" name="layoutWidget">
    <property name="geometry">
     <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>801</width>
-     <height>601</height>
+     <x>1</x>
+     <y>1</y>
+     <width>431</width>
+     <height>411</height>
     </rect>
    </property>
-   <layout class="QGridLayout" name="gridLayout">
-    <item row="2" column="0">
-     <widget class="QPushButton" name="pushButton">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QListWidget" name="listWidget"/>
+    </item>
+    <item>
+     <widget class="QPushButton" name="deletebtn">
       <property name="text">
-       <string>添加</string>
+       <string>删除选择项</string>
       </property>
      </widget>
     </item>
-    <item row="2" column="2">
+    <item>
+     <widget class="QPushButton" name="clearbtn">
+      <property name="text">
+       <string>清空全部</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="savebtn">
+      <property name="text">
+       <string>保存</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="Oppenfilebtn">
+      <property name="text">
+       <string>打开代办文件</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLineEdit" name="serchLineEdit"/>
+    </item>
+    <item>
+     <widget class="QLabel" name="label">
+      <property name="text">
+       <string>请输入文字：</string>
+      </property>
+     </widget>
+    </item>
+    <item>
      <widget class="QLineEdit" name="lineEdit">
       <property name="text">
        <string/>
       </property>
      </widget>
     </item>
-    <item row="1" column="2">
-     <widget class="QListWidget" name="listWidget"/>
+    <item>
+     <widget class="QPushButton" name="pushButton">
+      <property name="text">
+       <string>添加</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="updateLabel">
+      <property name="text">
+       <string/>
+      </property>
+     </widget>
     </item>
    </layout>
   </widget>
